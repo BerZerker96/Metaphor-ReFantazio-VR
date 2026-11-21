@@ -8,6 +8,10 @@
 ![version](https://img.shields.io/badge/version-0.7.5--alpha-00d6e8) ![game](https://img.shields.io/badge/game-Steam%20(Windows%20x64)-e2008a) ![OpenXR](https://img.shields.io/badge/OpenXR-any%20runtime-333) ![license](https://img.shields.io/badge/license-GPL--3.0-blue)
 
 
+
+<img width="5090" height="2668" alt="Ghost_1_r" src="https://github.com/user-attachments/assets/d1d9fbad-d2d5-42db-a30f-71d4edfd7d68" />
+
+
 ---
 
 ## 📦 Install
