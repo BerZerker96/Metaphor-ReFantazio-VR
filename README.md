@@ -73,7 +73,6 @@ Technical notes: `docs/ENGINE_NOTES.md`, `docs/FRAMEWORK.md`, `BUILD.md`; change
 | --- | --- |
 | **mark-mon** - [Dragon Age 2 VR](https://github.com/mark-mon/dragon-age-2-vr) | The VR framework the mod is built on: XrBridge (OpenXR host) and vrkit (VR menu) |
 | **Lyall** - [MetaphorFix](https://github.com/Lyall/MetaphorFix) | The game's resolution / HUD fix sites and values, intro skip (MIT) |
-| **BerZerker96** - [Guardians of the Galaxy VR](https://github.com/BerZerker96/Guardians-of-the-Galaxy-VR) | VR mod framework guide, performance manual and the culling / issue notes followed here |
 | **jrush64** - [Persona 5 Royal VR](https://github.com/jrush64/Persona5Royal-VR) | Reference for the GFD engine (used as a guide, no code copied) |
 | **itsloopyo** - [Metaphor head tracking](https://github.com/itsloopyo/metaphor-refantazio-headtracking) | Reference for the game's camera (used as a guide) |
 | **cursey** - [SafetyHook](https://github.com/cursey/safetyhook) | Mid-function hooks (Boost Software License 1.0) |
