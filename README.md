@@ -7,7 +7,6 @@
 
 ![version](https://img.shields.io/badge/version-0.7.5--alpha-00d6e8) ![game](https://img.shields.io/badge/game-Steam%20(Windows%20x64)-e2008a) ![OpenXR](https://img.shields.io/badge/OpenXR-any%20runtime-333) ![license](https://img.shields.io/badge/license-GPL--3.0-blue)
 
-![VR menu](docs/menu-preview.png)
 
 ---
 
